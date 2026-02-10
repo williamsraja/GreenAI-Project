@@ -1,0 +1,464 @@
+State,District,Market,Commodity,Variety,Grade,Date,Min_Price,Max_Price,Modal_Price,day,month,year,weekday,Commodity_Code
+Kerala,Kottayam,Ettumanoor,Onion,Onion,FAQ,2025-05-19,5000,6000,5500,19,5,2025,0,0
+Kerala,Kottayam,Pampady,Onion,Big,FAQ,2025-05-19,1900,2400,2000,19,5,2025,0,0
+Kerala,Kozhikode(Calicut),Mukkom,Onion,Onion,FAQ,2025-05-19,1800,2200,2000,19,5,2025,0,0
+Kerala,Ernakulam,Thrippunithura,Potato,Potato,FAQ,2025-05-19,3800,4000,3800,19,5,2025,0,1
+Kerala,Kozhikode(Calicut),Palayam,Tomato,Other,FAQ,2025-05-19,1500,1500,1500,19,5,2025,0,2
+Kerala,Malappuram,Perinthalmanna,Potato,Potato,FAQ,2025-05-19,2000,2800,2500,19,5,2025,0,1
+Kerala,Palakad,Koduvayoor,Potato,Other,FAQ,2025-05-19,3500,3900,3700,19,5,2025,0,1
+Himachal Pradesh,Kangra,Kangra(Jaisinghpur),Potato,Potato,FAQ,2025-05-19,1300,1400,1350,19,5,2025,0,1
+Himachal Pradesh,Hamirpur,Hamirpur,Potato,Desi,FAQ,2025-05-19,1000,1200,1100,19,5,2025,0,1
+Himachal Pradesh,Kangra,Kangra(Baijnath),Onion,Onion,FAQ,2025-05-19,1600,1800,1700,19,5,2025,0,0
+Himachal Pradesh,Kangra,Kangra(Baijnath),Potato,Potato,FAQ,2025-05-19,1100,1300,1200,19,5,2025,0,1
+Kerala,Alappuzha,Chengannur,Tomato,Tomato,FAQ,2025-05-19,3500,4200,4000,19,5,2025,0,2
+Rajasthan,Jaipur,Jaipur (F&V),Potato,Other,FAQ,2025-05-19,900,1400,1150,19,5,2025,0,1
+Rajasthan,Jaipur Rural,Bassi,Tomato,Other,Non-FAQ,2025-05-19,500,700,600,19,5,2025,0,2
+Rajasthan,Rajsamand,Rajsamand,Onion,Onion,FAQ,2025-05-19,1000,1400,1200,19,5,2025,0,0
+Rajasthan,Rajsamand,Rajsamand,Potato,Potato,FAQ,2025-05-19,900,1100,1000,19,5,2025,0,1
+Rajasthan,Sanchore,Sanchore,Potato,Other,FAQ,2025-05-19,1000,1300,1200,19,5,2025,0,1
+Punjab,Sangrur,Ahmedgarh,Potato,Other,FAQ,2025-05-19,1000,1200,1000,19,5,2025,0,1
+Punjab,Sangrur,Ahmedgarh,Tomato,Other,FAQ,2025-05-19,1200,1300,1300,19,5,2025,0,2
+Telangana,Hyderabad,Mahboob Manison,Onion,1st Sort,FAQ,2025-05-19,1100,1500,1400,19,5,2025,0,0
+Tripura,North Tripura,Dasda,Potato,Local,FAQ,2025-05-19,1500,2000,1750,19,5,2025,0,1
+Uttar Pradesh,Agra,Fatehabad,Potato,Desi,FAQ,2025-05-19,900,1400,1400,19,5,2025,0,1
+Uttar Pradesh,Aligarh,Charra,Onion,Red,FAQ,2025-05-19,1600,1700,1650,19,5,2025,0,0
+Uttar Pradesh,Amethi,Sultanpur,Potato,Desi,Non-FAQ,2025-05-19,980,1010,995,19,5,2025,0,1
+Tripura,Khowai,Teliamura,Potato,Jalander,FAQ,2025-05-19,1700,1900,1800,19,5,2025,0,1
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),Tomato,Deshi,FAQ,2025-05-19,1300,1300,1300,19,5,2025,0,2
+Tripura,Dhalai,Kulai,Potato,Local,FAQ,2025-05-19,2300,2500,2400,19,5,2025,0,1
+Odisha,Kendrapara,Kendrapara,Tomato,Tomato,FAQ,2025-05-19,2500,3000,2500,19,5,2025,0,2
+Odisha,Boudh,Khunthabandha,Potato,Other,Non-FAQ,2025-05-19,1000,1500,1200,19,5,2025,0,1
+Odisha,Bargarh,Attabira,Potato,Other,FAQ,2025-05-19,1800,2000,1800,19,5,2025,0,1
+Odisha,Bargarh,Attabira,Tomato,Other,FAQ,2025-05-19,1800,2200,2000,19,5,2025,0,2
+Odisha,Bhadrak,Chandabali,Tomato,Other,FAQ,2025-05-19,1650,2000,1800,19,5,2025,0,2
+Odisha,Boudh,Khunthabandha,Potato,Other,FAQ,2025-05-19,1200,1800,1500,19,5,2025,0,1
+Odisha,Sundergarh,Sargipali,Potato,Other,Non-FAQ,2025-05-19,1500,2000,1700,19,5,2025,0,1
+Punjab,Moga,Kot ise Khan,Potato,Other,Non-FAQ,2025-05-19,800,1000,900,19,5,2025,0,1
+Punjab,Moga,Nihal Singh Wala,Onion,Other,FAQ,2025-05-19,1300,1600,1500,19,5,2025,0,0
+Punjab,Moga,Nihal Singh Wala,Tomato,Other,FAQ,2025-05-19,800,1000,900,19,5,2025,0,2
+Punjab,Nawanshahr,Nawan Shahar(Subzi Mandi),Tomato,Other,FAQ,2025-05-19,450,550,530,19,5,2025,0,2
+Punjab,Amritsar,Rayya,Potato,Other,FAQ,2025-05-19,1300,1300,1300,19,5,2025,0,1
+Tripura,South District,Barpathari,Tomato,Tomato,FAQ,2025-05-19,3900,4100,4000,19,5,2025,0,2
+Uttar Pradesh,Agra,Achnera,Tomato,Deshi,FAQ,2025-05-19,700,800,750,19,5,2025,0,2
+Uttar Pradesh,Agra,Fatehabad,Tomato,Deshi,FAQ,2025-05-19,500,700,700,19,5,2025,0,2
+Uttar Pradesh,Amethi,Sultanpur,Tomato,Deshi,Non-FAQ,2025-05-19,660,685,675,19,5,2025,0,2
+Uttar Pradesh,Amroha,Amroha,Onion,Red,FAQ,2025-05-19,1100,1270,1190,19,5,2025,0,0
+Uttar Pradesh,Amroha,Amroha,Potato,Kufri Megha,FAQ,2025-05-19,1050,1200,1130,19,5,2025,0,1
+Uttar Pradesh,Amroha,Amroha,Tomato,Deshi,FAQ,2025-05-19,650,850,750,19,5,2025,0,2
+Telangana,Ranga Reddy,Kukatpally(Rythu Bazar),Tomato,Deshi,FAQ,2025-05-19,1300,1300,1300,19,5,2025,0,2
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),Onion,1st Sort,Non-FAQ,2025-05-19,1600,1600,1600,19,5,2025,0,0
+Telangana,Warangal,Warangal,Tomato,Tomato,FAQ,2025-05-19,800,1000,900,19,5,2025,0,2
+Tripura,Dhalai,Kulai,Tomato,Deshi,FAQ,2025-05-19,4500,5000,4800,19,5,2025,0,2
+Uttar Pradesh,Badaun,Badayoun,Potato,Desi,FAQ,2025-05-19,1080,1190,1135,19,5,2025,0,1
+Uttar Pradesh,Bareilly,Anwala,Onion,Red,FAQ,2025-05-19,1000,1200,1100,19,5,2025,0,0
+Uttar Pradesh,Etawah,Jasvantnagar,Tomato,Hybrid,FAQ,2025-05-19,1235,1335,1285,19,5,2025,0,2
+Uttar Pradesh,Hardoi,Hardoi,Onion,Pusa-Red,FAQ,2025-05-19,1140,1210,1180,19,5,2025,0,0
+Uttar Pradesh,Hathras,Shadabad,Onion,Red,FAQ,2025-05-19,1700,1800,1750,19,5,2025,0,0
+Uttar Pradesh,Badaun,Badayoun,Potato,Desi,Non-FAQ,2025-05-19,1000,1080,1040,19,5,2025,0,1
+Uttar Pradesh,Badaun,Ujhani,Tomato,Local,FAQ,2025-05-19,800,830,815,19,5,2025,0,2
+Telangana,Ranga Reddy,Kukatpally(Rythu Bazar),Potato,(Red Nanital),FAQ,2025-05-19,2500,2500,2500,19,5,2025,0,1
+Punjab,Pathankot,Pathankot,Onion,Onion,Non-FAQ,2025-05-19,1100,1500,1500,19,5,2025,0,0
+Punjab,Hoshiarpur,Tanda Urmur,Tomato,Other,FAQ,2025-05-19,1200,1500,1400,19,5,2025,0,2
+Punjab,Hoshiarpur,Garh Shankar,Tomato,Deshi,Non-FAQ,2025-05-19,750,1000,800,19,5,2025,0,2
+Punjab,Hoshiarpur,GarhShankar (Kotfatuhi),Potato,Other,FAQ,2025-05-19,600,1000,800,19,5,2025,0,1
+Punjab,Patiala,Ghanaur,Potato,Other,FAQ,2025-05-19,800,1000,900,19,5,2025,0,1
+Telangana,Hyderabad,Mahboob Manison,Onion,2nd Sort,Non-FAQ,2025-05-19,300,1000,800,19,5,2025,0,0
+Rajasthan,Jalore,Bhinmal,Tomato,Other,Non-FAQ,2025-05-19,500,500,500,19,5,2025,0,2
+Punjab,Ropar (Rupnagar),Morinda,Onion,Onion,Non-FAQ,2025-05-19,1300,1500,1400,19,5,2025,0,0
+Punjab,Patiala,Ghanaur,Tomato,Other,FAQ,2025-05-19,600,800,700,19,5,2025,0,2
+Rajasthan,Ganganagar,Suratgarh,Potato,(Red Nanital),FAQ,2025-05-19,700,1000,750,19,5,2025,0,1
+Uttar Pradesh,Khiri (Lakhimpur),Maigalganj,Potato,Desi,FAQ,2025-05-19,1425,1475,1450,19,5,2025,0,1
+Haryana,Fatehabad,Fatehabad,Onion,Other,FAQ,2025-05-19,1200,1200,1200,19,5,2025,0,0
+Haryana,Fatehabad,Fatehabad,Tomato,Other,FAQ,2025-05-19,1000,1000,1000,19,5,2025,0,2
+Haryana,Hissar,Barwala(Hisar),Onion,Other,FAQ,2025-05-19,900,1000,1000,19,5,2025,0,0
+Haryana,Hissar,Barwala(Hisar),Tomato,Other,FAQ,2025-05-19,700,1000,900,19,5,2025,0,2
+Haryana,Hissar,Hansi,Onion,Other,Non-FAQ,2025-05-19,1000,2000,1500,19,5,2025,0,0
+Gujarat,Rajkot,Rajkot(Veg.Sub Yard),Potato,Desi,FAQ,2025-05-19,800,1900,1350,19,5,2025,0,1
+Gujarat,Surendranagar,Vadhvan,Potato,Potato,Non-FAQ,2025-05-19,1500,2000,1750,19,5,2025,0,1
+Haryana,Hissar,Uklana,Tomato,Other,FAQ,2025-05-19,600,700,700,19,5,2025,0,2
+Haryana,Kurukshetra,Babain,Onion,Local,FAQ,2025-05-19,250,979,800,19,5,2025,0,0
+Haryana,Sonipat,Gohana,Tomato,Other,FAQ,2025-05-19,800,1200,1000,19,5,2025,0,2
+Himachal Pradesh,Chamba,Chamba,Tomato,Other,FAQ,2025-05-19,1600,2000,1800,19,5,2025,0,2
+Gujarat,Navsari,Bilimora,Onion,Nasik,FAQ,2025-05-19,1000,1800,1400,19,5,2025,0,0
+Uttar Pradesh,Sitapur,Hargaon (Laharpur),Onion,Nasik,FAQ,2025-05-19,950,1050,1000,19,5,2025,0,0
+Uttar Pradesh,Sitapur,Hargaon (Laharpur),Potato,Local,FAQ,2025-05-19,850,950,900,19,5,2025,0,1
+Uttar Pradesh,Sitapur,Sitapur,Onion,Red,FAQ,2025-05-19,1000,1300,1175,19,5,2025,0,0
+Uttar Pradesh,Sitapur,Sitapur,Tomato,Hybrid,FAQ,2025-05-19,700,900,800,19,5,2025,0,2
+Uttrakhand,Dehradoon,Rishikesh,Onion,Other,FAQ,2025-05-19,1100,1450,1250,19,5,2025,0,0
+Uttrakhand,Dehradoon,Vikasnagar,Onion,Other,Non-FAQ,2025-05-19,1200,1200,1200,19,5,2025,0,0
+Uttar Pradesh,Sambhal,Bhehjoi,Potato,Potato,Non-FAQ,2025-05-19,700,710,705,19,5,2025,0,1
+Uttar Pradesh,Rampur,Tanda(Rampur),Tomato,Deshi,FAQ,2025-05-19,800,840,820,19,5,2025,0,2
+Uttar Pradesh,Mau(Maunathbhanjan),Kopaganj,Potato,Desi,FAQ,2025-05-19,700,900,800,19,5,2025,0,1
+Uttar Pradesh,Muzaffarnagar,Muzzafarnagar,Tomato,Hybrid,FAQ,2025-05-19,750,900,800,19,5,2025,0,2
+Uttar Pradesh,Pillibhit,Pilibhit,Tomato,Local,FAQ,2025-05-19,755,835,795,19,5,2025,0,2
+Uttar Pradesh,Pillibhit,Pilibhit,Tomato,Local,Non-FAQ,2025-05-19,655,730,690,19,5,2025,0,2
+Uttar Pradesh,Prayagraj,Ajuha,Tomato,Deshi,FAQ,2025-05-19,740,880,800,19,5,2025,0,2
+Uttar Pradesh,Muzaffarnagar,Muzzafarnagar,Tomato,Hybrid,Non-FAQ,2025-05-19,600,700,650,19,5,2025,0,2
+Uttrakhand,Haridwar,Haridwar Union,Potato,Potato,FAQ,2025-05-19,800,1000,900,19,5,2025,0,1
+Gujarat,Amreli,Damnagar,Tomato,Local,Non-FAQ,2025-05-19,1650,2550,2050,19,5,2025,0,2
+West Bengal,Puruliya,Balarampur,Onion,Other,FAQ,2025-05-19,1500,1800,1600,19,5,2025,0,0
+Uttrakhand,Haridwar,Roorkee,Potato,Other,FAQ,2025-05-19,800,1200,1000,19,5,2025,0,1
+Uttrakhand,Nanital,Ramnagar,Onion,Other,FAQ,2025-05-19,2100,2500,2300,19,5,2025,0,0
+Uttrakhand,Haridwar,Haridwar Union,Onion,Onion,FAQ,2025-05-19,1000,1500,1200,19,5,2025,0,0
+Uttar Pradesh,Badaun,Badayoun,Onion,Nasik,FAQ,2025-05-19,1150,1270,1210,19,5,2025,0,0
+Punjab,Hoshiarpur,Tanda Urmur,Potato,Other,FAQ,2025-05-19,1100,1300,1200,19,5,2025,0,1
+Punjab,Ludhiana,Doraha,Potato,Other,Non-FAQ,2025-05-19,600,800,700,19,5,2025,0,1
+Punjab,Ludhiana,Doraha,Tomato,Other,Non-FAQ,2025-05-19,900,1600,1400,19,5,2025,0,2
+Punjab,Ludhiana,Sahnewal,Tomato,Tomato,FAQ,2025-05-19,1000,1000,1000,19,5,2025,0,2
+Punjab,Nawanshahr,Nawan Shahar(Subzi Mandi),Onion,Other,FAQ,2025-05-19,1200,1400,1300,19,5,2025,0,0
+Punjab,Hoshiarpur,Tanda Urmur,Onion,Other,FAQ,2025-05-19,1500,2000,1800,19,5,2025,0,0
+Punjab,Fazilka,Fazilka,Potato,Other,FAQ,2025-05-19,500,1000,800,19,5,2025,0,1
+Punjab,Fazilka,Fazilka,Tomato,Other,FAQ,2025-05-19,800,1200,1000,19,5,2025,0,2
+Punjab,Hoshiarpur,Garh Shankar,Potato,Other,Non-FAQ,2025-05-19,600,1000,800,19,5,2025,0,1
+Punjab,Hoshiarpur,GarhShankar (Kotfatuhi),Onion,Other,FAQ,2025-05-19,1000,1300,1200,19,5,2025,0,0
+Punjab,Hoshiarpur,GarhShankar (Kotfatuhi),Tomato,Other,FAQ,2025-05-19,800,1200,1000,19,5,2025,0,2
+Punjab,Hoshiarpur,Mukerian(Talwara),Onion,Onion,FAQ,2025-05-19,1600,2000,1800,19,5,2025,0,0
+Punjab,Nawanshahr,Nawan Shahar(Subzi Mandi),Potato,Other,FAQ,2025-05-19,500,600,550,19,5,2025,0,1
+Rajasthan,Ganganagar,Suratgarh,Tomato,Deshi,FAQ,2025-05-19,500,900,750,19,5,2025,0,2
+Rajasthan,Hanumangarh,Goluwala,Onion,1st Sort,FAQ,2025-05-19,1000,1100,1100,19,5,2025,0,0
+Rajasthan,Hanumangarh,Goluwala,Potato,(Red Nanital),FAQ,2025-05-19,1000,1100,1100,19,5,2025,0,1
+Rajasthan,Hanumangarh,Sangriya,Potato,Potato,FAQ,2025-05-19,500,1600,1200,19,5,2025,0,1
+Rajasthan,Sanchore,Sanchore,Tomato,Other,FAQ,2025-05-19,1500,2000,1800,19,5,2025,0,2
+Rajasthan,Ganganagar,Sriganganagar (F&V),Tomato,Other,FAQ,2025-05-19,900,1300,1100,19,5,2025,0,2
+Punjab,Pathankot,Pathankot,Tomato,Tomato,Non-FAQ,2025-05-19,600,800,800,19,5,2025,0,2
+Punjab,Sangrur,Ahmedgarh,Onion,Other,FAQ,2025-05-19,1400,1500,1500,19,5,2025,0,0
+Rajasthan,Ganganagar,Sriganganagar (F&V),Potato,Other,FAQ,2025-05-19,700,900,800,19,5,2025,0,1
+Punjab,Amritsar,Rayya,Onion,Red,Non-FAQ,2025-05-19,1600,1600,1600,19,5,2025,0,0
+Kerala,Kozhikode(Calicut),Mukkom,Potato,Other,FAQ,2025-05-19,2400,2800,2600,19,5,2025,0,1
+Odisha,Boudh,Khunthabandha,Onion,Other,FAQ,2025-05-19,1200,1800,1500,19,5,2025,0,0
+Odisha,Boudh,Khunthabandha,Tomato,Other,Non-FAQ,2025-05-19,1000,1500,1200,19,5,2025,0,2
+Odisha,Dhenkanal,Hindol,Potato,Potato,Non-FAQ,2025-05-19,1700,2000,1800,19,5,2025,0,1
+Odisha,Dhenkanal,Kamakhyanagar,Potato,Potato,Non-FAQ,2025-05-19,1900,2100,2000,19,5,2025,0,1
+Odisha,Dhenkanal,Kamakhyanagar,Tomato,Tomato,Non-FAQ,2025-05-19,1900,2100,2000,19,5,2025,0,2
+Odisha,Rayagada,Gunpur,Tomato,Other,FAQ,2025-05-19,2100,3150,2560,19,5,2025,0,2
+Odisha,Boudh,Boudh,Onion,Other,FAQ,2025-05-19,1500,2500,2000,19,5,2025,0,0
+Kerala,Thirssur,Thrissur,Potato,Potato,FAQ,2025-05-19,3000,3000,3000,19,5,2025,0,1
+Odisha,Balasore,Nilagiri,Tomato,Other,Non-FAQ,2025-05-19,1200,1300,1250,19,5,2025,0,2
+Madhya Pradesh,Morena,Sabalgarh(F&V),Onion,Onion,Non-FAQ,2025-05-19,550,700,600,19,5,2025,0,0
+Telangana,Hyderabad,Mahboob Manison,Potato,(Red Nanital),FAQ,2025-05-19,2300,2300,2300,19,5,2025,0,1
+Uttar Pradesh,Muzaffarnagar,Muzzafarnagar,Onion,Red,FAQ,2025-05-19,1150,1400,1225,19,5,2025,0,0
+Uttar Pradesh,Muzaffarnagar,Muzzafarnagar,Onion,Red,Non-FAQ,2025-05-19,1000,1100,1050,19,5,2025,0,0
+Uttar Pradesh,Muzaffarnagar,Muzzafarnagar,Potato,Desi,FAQ,2025-05-19,1000,1250,1080,19,5,2025,0,1
+Uttar Pradesh,Muzaffarnagar,Muzzafarnagar,Potato,Desi,Non-FAQ,2025-05-19,800,950,900,19,5,2025,0,1
+Uttar Pradesh,Pillibhit,Pilibhit,Potato,Potato,FAQ,2025-05-19,1105,1185,1145,19,5,2025,0,1
+Uttar Pradesh,Pillibhit,Pilibhit,Potato,Potato,Non-FAQ,2025-05-19,1005,1080,1040,19,5,2025,0,1
+Uttar Pradesh,Prayagraj,Ajuha,Potato,Desi,FAQ,2025-05-19,1130,1275,1200,19,5,2025,0,1
+Uttar Pradesh,Etawah,Jasvantnagar,Potato,Potato,FAQ,2025-05-19,900,1100,1000,19,5,2025,0,1
+Uttar Pradesh,Hathras,Shadabad,Tomato,Deshi,FAQ,2025-05-19,1200,1300,1250,19,5,2025,0,2
+Uttar Pradesh,Kaushambi,Manjhanpur,Potato,Desi,FAQ,2025-05-19,1125,1280,1200,19,5,2025,0,1
+Uttar Pradesh,Khiri (Lakhimpur),Maigalganj,Onion,Red,FAQ,2025-05-19,2500,2570,2540,19,5,2025,0,0
+Uttar Pradesh,Maharajganj,Anandnagar,Tomato,Deshi,FAQ,2025-05-19,600,700,650,19,5,2025,0,2
+Uttar Pradesh,Mainpuri,Ghiraur,Onion,Red,FAQ,2025-05-19,1080,1280,1180,19,5,2025,0,0
+Uttrakhand,Nanital,Ramnagar,Potato,Other,FAQ,2025-05-19,2300,2500,2400,19,5,2025,0,1
+West Bengal,Hooghly,Sheoraphuly,Potato,Jyoti,FAQ,2025-05-19,1400,1440,1420,19,5,2025,0,1
+West Bengal,Jhargram,Jhargram,Potato,Jyoti,FAQ,2025-05-19,1210,1280,1260,19,5,2025,0,1
+West Bengal,Medinipur(W),Ghatal,Tomato,Local,FAQ,2025-05-19,2000,2200,2100,19,5,2025,0,2
+Uttar Pradesh,Etah,Awagarh,Potato,Desi,FAQ,2025-05-19,900,1050,1000,19,5,2025,0,1
+Uttar Pradesh,Bulandshahar,Gulavati,Potato,Desi,FAQ,2025-05-19,900,1100,1000,19,5,2025,0,1
+Tripura,Gomati,Nutanbazar,Tomato,Hybrid,FAQ,2025-05-19,9850,10000,9950,19,5,2025,0,2
+Tripura,South District,Barpathari,Potato,Jalander,FAQ,2025-05-19,2000,2200,2100,19,5,2025,0,1
+Uttar Pradesh,Aligarh,Charra,Potato,Desi,FAQ,2025-05-19,1000,1200,1100,19,5,2025,0,1
+Telangana,Warangal,Warangal,Potato,Potato,FAQ,2025-05-19,2500,3000,2750,19,5,2025,0,1
+Uttar Pradesh,Amethi,Sultanpur,Onion,Red,FAQ,2025-05-19,1250,1285,1270,19,5,2025,0,0
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),Potato,(Red Nanital),FAQ,2025-05-19,2500,2500,2500,19,5,2025,0,1
+Uttar Pradesh,Amethi,Sultanpur,Onion,Red,Non-FAQ,2025-05-19,1070,1095,1085,19,5,2025,0,0
+Uttar Pradesh,Ballia,Rasda,Onion,Red,FAQ,2025-05-19,1080,1225,1150,19,5,2025,0,0
+Uttar Pradesh,Ballia,Rasda,Potato,Desi,FAQ,2025-05-19,1110,1225,1180,19,5,2025,0,1
+Uttar Pradesh,Balrampur,Balrampur,Onion,Red,FAQ,2025-05-19,1140,1350,1245,19,5,2025,0,0
+Uttar Pradesh,Balrampur,Balrampur,Potato,Desi,FAQ,2025-05-19,1160,1385,1280,19,5,2025,0,1
+Uttar Pradesh,Balrampur,Panchpedwa,Potato,Potato,FAQ,2025-05-19,1200,1600,1400,19,5,2025,0,1
+Uttar Pradesh,Balrampur,Panchpedwa,Tomato,Tomato,FAQ,2025-05-19,1500,1900,1700,19,5,2025,0,2
+Uttar Pradesh,Balrampur,Tulsipur,Onion,Red,FAQ,2025-05-19,1200,1280,1240,19,5,2025,0,0
+Uttar Pradesh,Bareilly,Anwala,Potato,Desi,FAQ,2025-05-19,800,1000,900,19,5,2025,0,1
+Uttar Pradesh,Bijnor,Kiratpur,Tomato,Tomato,Non-FAQ,2025-05-19,700,800,750,19,5,2025,0,2
+Uttar Pradesh,Bulandshahar,Divai,Potato,F.A.Q.,FAQ,2025-05-19,800,1000,900,19,5,2025,0,1
+Uttar Pradesh,Amroha,Dhanaura,Potato,Desi,Non-FAQ,2025-05-19,600,800,700,19,5,2025,0,1
+Uttar Pradesh,Amethi,Sultanpur,Tomato,Deshi,FAQ,2025-05-19,790,835,815,19,5,2025,0,2
+Uttar Pradesh,Badaun,Badayoun,Tomato,Deshi,Non-FAQ,2025-05-19,660,750,700,19,5,2025,0,2
+Uttar Pradesh,Badaun,Ujhani,Onion,Red,FAQ,2025-05-19,1200,1260,1240,19,5,2025,0,0
+Uttar Pradesh,Badaun,Ujhani,Onion,Red,Non-FAQ,2025-05-19,1100,1150,1120,19,5,2025,0,0
+Uttar Pradesh,Badaun,Ujhani,Potato,Local,FAQ,2025-05-19,1100,1150,1125,19,5,2025,0,1
+Kerala,Kottayam,Ettumanoor,Tomato,Tomato,FAQ,2025-05-19,2800,3200,3000,19,5,2025,0,2
+West Bengal,Murshidabad,Kandi,Potato,Local,FAQ,2025-05-19,1300,1400,1350,19,5,2025,0,1
+Uttrakhand,Haridwar,Roorkee,Onion,Other,FAQ,2025-05-19,2000,4000,3000,19,5,2025,0,0
+Uttrakhand,Haridwar,Roorkee,Tomato,Other,FAQ,2025-05-19,800,1200,1000,19,5,2025,0,2
+West Bengal,Bankura,Indus(Bankura Sadar),Potato,Jyoti,FAQ,2025-05-19,1240,1280,1260,19,5,2025,0,1
+West Bengal,Malda,English Bazar,Potato,Local,FAQ,2025-05-19,1200,1220,1210,19,5,2025,0,1
+West Bengal,Malda,Samsi,Onion,Onion,FAQ,2025-05-19,1400,1700,1500,19,5,2025,0,0
+West Bengal,Medinipur(W),Ghatal,Potato,Jyoti,FAQ,2025-05-19,2250,2350,2300,19,5,2025,0,1
+Gujarat,Vadodara(Baroda),Padra,Tomato,Other,FAQ,2025-05-19,1400,1600,1500,19,5,2025,0,2
+Haryana,Gurgaon,Gurgaon,Onion,Other,Non-FAQ,2025-05-19,800,1000,900,19,5,2025,0,0
+Gujarat,Surat,Surat,Potato,Other,FAQ,2025-05-19,700,2000,1350,19,5,2025,0,1
+Uttrakhand,Haridwar,Manglaur,Onion,Other,FAQ,2025-05-19,1200,1500,1300,19,5,2025,0,0
+Uttar Pradesh,Bareilly,Anwala,Tomato,Deshi,FAQ,2025-05-19,1000,1200,1100,19,5,2025,0,2
+Uttar Pradesh,Bijnor,Bijnaur,Potato,Desi,FAQ,2025-05-19,1100,1160,1120,19,5,2025,0,1
+Uttar Pradesh,Hardoi,Hardoi,Potato,Kufri Megha,FAQ,2025-05-19,1150,1220,1190,19,5,2025,0,1
+Uttar Pradesh,Hardoi,Hardoi,Tomato,Hybrid,FAQ,2025-05-19,760,840,810,19,5,2025,0,2
+Uttar Pradesh,Balrampur,Balrampur,Tomato,Deshi,FAQ,2025-05-19,1020,1230,1125,19,5,2025,0,2
+Uttar Pradesh,Badaun,Badayoun,Onion,Nasik,Non-FAQ,2025-05-19,1050,1150,1100,19,5,2025,0,0
+Uttar Pradesh,Badaun,Badayoun,Tomato,Deshi,FAQ,2025-05-19,750,870,810,19,5,2025,0,2
+Uttar Pradesh,Bahraich,Naanpara,Potato,Potato,FAQ,2025-05-19,1700,1800,1750,19,5,2025,0,1
+Uttar Pradesh,Ballia,Rasda,Tomato,Deshi,FAQ,2025-05-19,710,835,780,19,5,2025,0,2
+Uttar Pradesh,Shamli,Kairana,Potato,Desi,FAQ,2025-05-19,700,800,750,19,5,2025,0,1
+Uttar Pradesh,Shamli,Kairana,Onion,Red,FAQ,2025-05-19,900,1000,950,19,5,2025,0,0
+Uttar Pradesh,Sant Kabir Nagar,Khalilabad,Onion,Red,FAQ,2025-05-19,1600,1800,1700,19,5,2025,0,0
+Uttar Pradesh,Mainpuri,Ghiraur,Tomato,Hybrid,FAQ,2025-05-19,660,860,760,19,5,2025,0,2
+Uttar Pradesh,Mau(Maunathbhanjan),Doharighat,Onion,Red,FAQ,2025-05-19,3900,4000,3955,19,5,2025,0,0
+Uttar Pradesh,Mau(Maunathbhanjan),Kopaganj,Tomato,Hybrid,FAQ,2025-05-19,500,700,600,19,5,2025,0,2
+Uttar Pradesh,Prayagraj,Ajuha,Onion,Red,FAQ,2025-05-19,1160,1300,1230,19,5,2025,0,0
+Kerala,Alappuzha,Chengannur,Onion,Small,FAQ,2025-05-19,5700,6000,5800,19,5,2025,0,0
+Kerala,Alappuzha,Cherthala,Potato,Chips,FAQ,2025-05-19,4500,4700,4600,19,5,2025,0,1
+Kerala,Alappuzha,Harippad,Onion,Big,FAQ,2025-05-19,2000,2500,2000,19,5,2025,0,0
+Jammu and Kashmir,Kathua,Kathua,Potato,Other,FAQ,2025-05-19,800,1000,900,19,5,2025,0,1
+Kerala,Ernakulam,Thrippunithura,Onion,Big,FAQ,2025-05-19,2500,2500,2500,19,5,2025,0,0
+Kerala,Idukki,Munnar,Onion,Big,FAQ,2025-05-19,3000,4000,3500,19,5,2025,0,0
+Kerala,Idukki,Munnar,Onion,Small,FAQ,2025-05-19,4500,6000,5000,19,5,2025,0,0
+Kerala,Kannur,Thalasserry,Potato,Other,FAQ,2025-05-19,2600,3000,2800,19,5,2025,0,1
+Kerala,Kannur,Thalasserry,Tomato,Other,FAQ,2025-05-19,1600,2000,1800,19,5,2025,0,2
+Himachal Pradesh,Kangra,Palampur,Tomato,Tomato,FAQ,2025-05-19,1400,1500,1450,19,5,2025,0,2
+Kerala,Ernakulam,North Paravur,Onion,1st Sort,FAQ,2025-05-19,5000,5500,5200,19,5,2025,0,0
+Kerala,Ernakulam,North Paravur,Tomato,Deshi,FAQ,2025-05-19,2200,3500,2800,19,5,2025,0,2
+Himachal Pradesh,Kangra,Palampur,Onion,Other,FAQ,2025-05-19,1700,1800,1750,19,5,2025,0,0
+Haryana,Sonipat,Ganaur,Onion,Onion,FAQ,2025-05-19,1800,2000,1800,19,5,2025,0,0
+Haryana,Sonipat,Ganaur,Tomato,Tomato,FAQ,2025-05-19,700,800,700,19,5,2025,0,2
+Haryana,Yamuna Nagar,Radaur,Tomato,Other,FAQ,2025-05-19,600,800,700,19,5,2025,0,2
+Haryana,Hissar,Uklana,Potato,Potato,FAQ,2025-05-19,900,900,900,19,5,2025,0,1
+Haryana,Kurukshetra,Pehowa,Onion,Other,FAQ,2025-05-19,900,1000,1000,19,5,2025,0,0
+Haryana,Mewat,Tauru,Onion,Nasik,FAQ,2025-05-19,1500,1500,1500,19,5,2025,0,0
+Haryana,Mewat,Tauru,Potato,Local,FAQ,2025-05-19,1200,1200,1200,19,5,2025,0,1
+Haryana,Mewat,Tauru,Tomato,Deshi,FAQ,2025-05-19,1000,1000,1000,19,5,2025,0,2
+Haryana,Panchkula,Panchkul(Kalka),Tomato,Other,FAQ,2025-05-19,1500,2500,2000,19,5,2025,0,2
+Himachal Pradesh,Kangra,Kangra,Tomato,Other,FAQ,2025-05-19,1000,1200,1100,19,5,2025,0,2
+Himachal Pradesh,Kangra,Dharamshala,Potato,Other,FAQ,2025-05-19,1000,1100,1050,19,5,2025,0,1
+Himachal Pradesh,Kangra,Kangra,Onion,Other,FAQ,2025-05-19,2000,2200,2100,19,5,2025,0,0
+West Bengal,Sounth 24 Parganas,Baruipur(Canning),Onion,Other,FAQ,2025-05-19,1700,1900,1800,19,5,2025,0,0
+Punjab,Amritsar,Rayya,Tomato,Hybrid,Non-FAQ,2025-05-19,800,800,800,19,5,2025,0,2
+Uttar Pradesh,Mainpuri,Ghiraur,Potato,Local,FAQ,2025-05-19,1085,1285,1185,19,5,2025,0,1
+Uttar Pradesh,Sant Kabir Nagar,Khalilabad,Potato,Desi,FAQ,2025-05-19,800,1000,900,19,5,2025,0,1
+Uttar Pradesh,Maharajganj,Anandnagar,Potato,Red,FAQ,2025-05-19,1000,1400,1200,19,5,2025,0,1
+Uttar Pradesh,Bulandshahar,Gulavati,Onion,Red,FAQ,2025-05-19,1500,1700,1600,19,5,2025,0,0
+Uttar Pradesh,Etah,Awagarh,Onion,Red,Non-FAQ,2025-05-19,1200,1500,1300,19,5,2025,0,0
+Uttar Pradesh,Etah,Awagarh,Tomato,Hybrid,Non-FAQ,2025-05-19,600,700,650,19,5,2025,0,2
+Uttar Pradesh,Firozabad,Sirsaganj,Potato,Potato,FAQ,2025-05-19,1000,1200,1100,19,5,2025,0,1
+Uttar Pradesh,Hathras,Shadabad,Potato,Desi,FAQ,2025-05-19,800,900,850,19,5,2025,0,1
+Uttar Pradesh,Kaushambi,Manjhanpur,Tomato,Deshi,FAQ,2025-05-19,700,850,760,19,5,2025,0,2
+Uttar Pradesh,Khiri (Lakhimpur),Maigalganj,Tomato,Local,FAQ,2025-05-19,1500,1580,1540,19,5,2025,0,2
+Uttar Pradesh,Maharajganj,Anandnagar,Onion,Red,FAQ,2025-05-19,1200,1400,1300,19,5,2025,0,0
+Uttar Pradesh,Sitapur,Sitapur,Potato,Desi,FAQ,2025-05-19,1000,1300,1200,19,5,2025,0,1
+West Bengal,Malda,English Bazar,Onion,Other,FAQ,2025-05-19,1400,1600,1500,19,5,2025,0,0
+West Bengal,Malda,Samsi,Potato,Local,FAQ,2025-05-19,1200,1220,1210,19,5,2025,0,1
+West Bengal,Puruliya,Balarampur,Tomato,Other,FAQ,2025-05-19,1200,1500,1400,19,5,2025,0,2
+West Bengal,Uttar Dinajpur,Islampur,Potato,Local,FAQ,2025-05-19,1100,1200,1150,19,5,2025,0,1
+Uttar Pradesh,Bijnor,Kiratpur,Potato,Potato,Non-FAQ,2025-05-19,800,900,850,19,5,2025,0,1
+Uttar Pradesh,Bijnor,Bijnaur,Tomato,Hybrid,FAQ,2025-05-19,800,900,830,19,5,2025,0,2
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),Onion,1st Sort,FAQ,2025-05-19,1600,1600,1600,19,5,2025,0,0
+Telangana,Hyderabad,Mahboob Manison,Tomato,Deshi,FAQ,2025-05-19,600,800,700,19,5,2025,0,2
+Rajasthan,Sanchore,Sanchore,Onion,Other,FAQ,2025-05-19,1000,1400,1200,19,5,2025,0,0
+Rajasthan,Hanumangarh,Sangriya,Onion,Onion,FAQ,2025-05-19,800,1300,1000,19,5,2025,0,0
+Rajasthan,Jaipur Rural,Bassi,Onion,Other,Non-FAQ,2025-05-19,1300,1500,1400,19,5,2025,0,0
+Rajasthan,Rajsamand,Rajsamand,Tomato,Tomato,FAQ,2025-05-19,600,800,700,19,5,2025,0,2
+Uttar Pradesh,Badaun,Ujhani,Potato,Local,Non-FAQ,2025-05-19,1000,1050,1020,19,5,2025,0,1
+Uttar Pradesh,Balrampur,Panchpedwa,Onion,Red,FAQ,2025-05-19,1600,2000,1800,19,5,2025,0,0
+Uttar Pradesh,Amroha,Dhanaura,Tomato,Deshi,Non-FAQ,2025-05-19,600,800,700,19,5,2025,0,2
+Uttar Pradesh,Amroha,Dhanaura,Onion,Medium,Non-FAQ,2025-05-19,1000,1400,1200,19,5,2025,0,0
+Tripura,Khowai,Teliamura,Onion,Nasik,FAQ,2025-05-19,2000,2200,2100,19,5,2025,0,0
+Tripura,North Tripura,Dasda,Onion,Onion,FAQ,2025-05-19,2500,3000,2750,19,5,2025,0,0
+Uttar Pradesh,Amethi,Sultanpur,Potato,Desi,FAQ,2025-05-19,1140,1170,1155,19,5,2025,0,1
+Tripura,South District,Barpathari,Onion,Red,FAQ,2025-05-19,2400,2600,2500,19,5,2025,0,0
+Himachal Pradesh,Kangra,Kangra,Potato,Other,FAQ,2025-05-19,1200,1600,1400,19,5,2025,0,1
+Himachal Pradesh,Kangra,Dharamshala,Tomato,Other,FAQ,2025-05-19,1200,1400,1300,19,5,2025,0,2
+Himachal Pradesh,Kangra,Kangra(Jaisinghpur),Onion,1st Sort,FAQ,2025-05-19,1800,1900,1850,19,5,2025,0,0
+Himachal Pradesh,Solan,Solan(Nalagarh),Onion,Other,FAQ,2025-05-19,1400,1800,1600,19,5,2025,0,0
+Himachal Pradesh,Solan,Solan(Nalagarh),Potato,Other,FAQ,2025-05-19,1100,1300,1200,19,5,2025,0,1
+Himachal Pradesh,Kangra,Kangra(Jaisinghpur),Tomato,Tomato,FAQ,2025-05-19,1500,1800,1700,19,5,2025,0,2
+Himachal Pradesh,Kangra,Kangra(Nagrota Bagwan),Potato,Other,FAQ,2025-05-19,1000,1500,1200,19,5,2025,0,1
+Gujarat,Surat,Surat,Tomato,Other,FAQ,2025-05-19,600,2000,1300,19,5,2025,0,2
+Rajasthan,Hanumangarh,Goluwala,Tomato,Deshi,FAQ,2025-05-19,1000,1000,1000,19,5,2025,0,2
+Haryana,Mahendragarh-Narnaul,Narnaul,Onion,Onion,FAQ,2025-05-19,800,1000,1000,19,5,2025,0,0
+Haryana,Mahendragarh-Narnaul,Narnaul,Potato,Potato,FAQ,2025-05-19,1200,1200,1200,19,5,2025,0,1
+Haryana,Mahendragarh-Narnaul,Narnaul,Tomato,Tomato,FAQ,2025-05-19,500,1000,600,19,5,2025,0,2
+Haryana,Mewat,Punhana,Tomato,Other,FAQ,2025-05-19,800,800,800,19,5,2025,0,2
+Haryana,Rohtak,Meham,Potato,Other,FAQ,2025-05-19,700,800,750,19,5,2025,0,1
+Haryana,Kurukshetra,Pipli,Onion,Local,FAQ,2025-05-19,305,955,820,19,5,2025,0,0
+Haryana,Kurukshetra,Pehowa,Potato,Other,FAQ,2025-05-19,500,800,600,19,5,2025,0,1
+Haryana,Kaithal,Dhand,Tomato,Deshi,FAQ,2025-05-19,1000,1100,1080,19,5,2025,0,2
+Haryana,Gurgaon,Gurgaon,Potato,Other,FAQ,2025-05-19,800,1000,900,19,5,2025,0,1
+Haryana,Gurgaon,Gurgaon,Potato,Other,Non-FAQ,2025-05-19,700,900,800,19,5,2025,0,1
+Haryana,Gurgaon,Gurgaon,Tomato,Other,FAQ,2025-05-19,1000,1200,1100,19,5,2025,0,2
+Haryana,Hissar,Barwala(Hisar),Potato,Other,FAQ,2025-05-19,800,1000,900,19,5,2025,0,1
+Himachal Pradesh,Kangra,Kangra(Baijnath),Tomato,Tomato,FAQ,2025-05-19,1200,1500,1300,19,5,2025,0,2
+Himachal Pradesh,Chamba,Chamba,Onion,Other,FAQ,2025-05-19,1800,2000,1900,19,5,2025,0,0
+Himachal Pradesh,Hamirpur,Hamirpur,Onion,Other,FAQ,2025-05-19,1600,2000,1800,19,5,2025,0,0
+Himachal Pradesh,Hamirpur,Hamirpur,Tomato,Other,FAQ,2025-05-19,1500,1800,1650,19,5,2025,0,2
+Himachal Pradesh,Kangra,Dharamshala,Onion,Other,FAQ,2025-05-19,2000,2200,2100,19,5,2025,0,0
+Himachal Pradesh,Kangra,Kangra(Nagrota Bagwan),Tomato,Deshi,FAQ,2025-05-19,1000,1200,1100,19,5,2025,0,2
+Kerala,Ernakulam,Angamaly,Onion,Big,FAQ,2025-05-19,2400,3200,3000,19,5,2025,0,0
+Kerala,Alappuzha,Chengannur,Potato,Potato,FAQ,2025-05-19,3300,3600,3500,19,5,2025,0,1
+Kerala,Alappuzha,Chengannur,Onion,Onion,FAQ,2025-05-19,1900,2200,2000,19,5,2025,0,0
+Himachal Pradesh,Kangra,Palampur,Potato,Other,FAQ,2025-05-19,1200,1300,1250,19,5,2025,0,1
+Jammu and Kashmir,Kathua,Kathua,Onion,Other,FAQ,2025-05-19,1200,1300,1250,19,5,2025,0,0
+Haryana,Sonipat,Gohana,Potato,Other,Non-FAQ,2025-05-19,1000,1500,1200,19,5,2025,0,1
+Haryana,Gurgaon,Gurgaon,Tomato,Other,Non-FAQ,2025-05-19,800,1000,900,19,5,2025,0,2
+Gujarat,Surat,Surat,Onion,Other,FAQ,2025-05-19,600,2100,1350,19,5,2025,0,0
+Gujarat,Gandhinagar,Mansa(Manas Veg Yard),Tomato,Other,FAQ,2025-05-19,2000,2000,2000,19,5,2025,0,2
+Gujarat,Navsari,Bilimora,Tomato,Other,FAQ,2025-05-19,1000,2000,1500,19,5,2025,0,2
+Gujarat,Rajkot,Rajkot(Veg.Sub Yard),Onion,Onion,FAQ,2025-05-19,150,1075,700,19,5,2025,0,0
+Gujarat,Rajkot,Rajkot(Veg.Sub Yard),Tomato,Tomato,FAQ,2025-05-19,1000,2000,1500,19,5,2025,0,2
+Haryana,Hissar,Hansi,Potato,Other,Non-FAQ,2025-05-19,1000,3500,1000,19,5,2025,0,1
+Haryana,Kaithal,Dhand,Potato,Other,FAQ,2025-05-19,900,1200,1100,19,5,2025,0,1
+Haryana,Rewari,Kosli,Potato,Other,FAQ,2025-05-19,1000,1000,1000,19,5,2025,0,1
+Haryana,Rohtak,Meham,Tomato,Deshi,FAQ,2025-05-19,600,1000,800,19,5,2025,0,2
+Haryana,Sonipat,Gohana,Onion,Other,Non-FAQ,2025-05-19,1000,1500,1200,19,5,2025,0,0
+Haryana,Panipat,Samalkha,Onion,Local,FAQ,2025-05-19,1000,1000,1000,19,5,2025,0,0
+Haryana,Mewat,FerozpurZirkha(Nagina),Tomato,Other,FAQ,2025-05-19,400,600,500,19,5,2025,0,2
+Haryana,Mewat,Punhana,Onion,Other,FAQ,2025-05-19,1000,1200,1100,19,5,2025,0,0
+Haryana,Kaithal,Dhand,Onion,Other,FAQ,2025-05-19,1000,1400,1300,19,5,2025,0,0
+Haryana,Mewat,Punhana,Potato,Other,FAQ,2025-05-19,1200,1400,1300,19,5,2025,0,1
+Haryana,Panipat,Panipat,Onion,Other,FAQ,2025-05-19,500,1300,900,19,5,2025,0,0
+Haryana,Panipat,Panipat,Potato,Other,FAQ,2025-05-19,600,1200,900,19,5,2025,0,1
+Haryana,Panipat,Panipat,Tomato,Other,FAQ,2025-05-19,500,1000,750,19,5,2025,0,2
+Odisha,Sundergarh,Sargipali,Tomato,Other,Non-FAQ,2025-05-19,1800,2200,2000,19,5,2025,0,2
+Punjab,Amritsar,Rayya,Tomato,Hybrid,FAQ,2025-05-19,1200,1200,1200,19,5,2025,0,2
+Punjab,Hoshiarpur,Mukerian(Talwara),Tomato,Tomato,FAQ,2025-05-19,1000,1500,1200,19,5,2025,0,2
+Odisha,Balasore,Jaleswar,Potato,Other,FAQ,2025-05-19,1300,1700,1500,19,5,2025,0,1
+Odisha,Bargarh,Attabira,Onion,Other,FAQ,2025-05-19,1800,2000,1800,19,5,2025,0,0
+Odisha,Bhadrak,Chandabali,Onion,Other,FAQ,2025-05-19,2000,2500,2200,19,5,2025,0,0
+Odisha,Gajapati,Parlakhemundi,Tomato,Local,Non-FAQ,2025-05-19,1300,1500,1400,19,5,2025,0,2
+Odisha,Kendrapara,Kendrapara(Marshaghai),Potato,Potato,Non-FAQ,2025-05-19,1700,2000,1800,19,5,2025,0,1
+Punjab,Ropar (Rupnagar),Morinda,Tomato,Deshi,Non-FAQ,2025-05-19,1000,1200,1100,19,5,2025,0,2
+Punjab,Tarntaran,Patti,Potato,Other,FAQ,2025-05-19,400,500,450,19,5,2025,0,1
+Punjab,Patiala,Ghanaur,Onion,Other,FAQ,2025-05-19,1200,1400,1300,19,5,2025,0,0
+Punjab,Pathankot,Pathankot,Potato,Potato,Non-FAQ,2025-05-19,600,800,800,19,5,2025,0,1
+Punjab,Ludhiana,Khanna,Tomato,Other,FAQ,2025-05-19,800,1500,1000,19,5,2025,0,2
+Odisha,Balasore,Jaleswar,Onion,Other,FAQ,2025-05-19,1800,2200,2000,19,5,2025,0,0
+Madhya Pradesh,Morena,Sabalgarh(F&V),Tomato,Deshi,Non-FAQ,2025-05-19,900,1000,950,19,5,2025,0,2
+Kerala,Ernakulam,Perumbavoor,Potato,Potato,FAQ,2025-05-19,2400,3400,2700,19,5,2025,0,1
+Kerala,Kozhikode(Calicut),Palayam,Potato,Other,FAQ,2025-05-19,2300,2400,2300,19,5,2025,0,1
+Kerala,Palakad,Koduvayoor,Onion,Big,FAQ,2025-05-19,2000,2800,2400,19,5,2025,0,0
+Kerala,Malappuram,Kottakkal,Onion,Other,FAQ,2025-05-19,1800,2000,1900,19,5,2025,0,0
+Kerala,Malappuram,Kottakkal,Tomato,Other,FAQ,2025-05-19,1500,1700,1600,19,5,2025,0,2
+Haryana,Panipat,Samalkha,Tomato,Local,FAQ,2025-05-19,500,500,500,19,5,2025,0,2
+Haryana,Rewari,Kosli,Tomato,Other,FAQ,2025-05-19,1000,1000,1000,19,5,2025,0,2
+Haryana,Rohtak,Meham,Onion,Other,FAQ,2025-05-19,1000,1200,1100,19,5,2025,0,0
+Haryana,Sonipat,Ganaur,Potato,Potato,FAQ,2025-05-19,1200,1400,1200,19,5,2025,0,1
+Haryana,Yamuna Nagar,Radaur,Onion,Other,FAQ,2025-05-19,900,1100,1000,19,5,2025,0,0
+Haryana,Yamuna Nagar,Radaur,Potato,Other,FAQ,2025-05-19,700,900,800,19,5,2025,0,1
+Haryana,Hissar,Hansi,Tomato,Other,Non-FAQ,2025-05-19,600,1000,800,19,5,2025,0,2
+Haryana,Hissar,Uklana,Onion,Onion,FAQ,2025-05-19,1000,1100,1100,19,5,2025,0,0
+Haryana,Kaithal,Cheeka,Potato,Other,Non-FAQ,2025-05-19,600,700,650,19,5,2025,0,1
+Haryana,Mewat,FerozpurZirkha(Nagina),Onion,Other,FAQ,2025-05-19,1200,1600,1400,19,5,2025,0,0
+Haryana,Yamuna Nagar,Sadhaura,Tomato,Tomato,FAQ,2025-05-19,300,500,400,19,5,2025,0,2
+Himachal Pradesh,Kangra,Kangra(Nagrota Bagwan),Onion,Other,FAQ,2025-05-19,1800,2000,1900,19,5,2025,0,0
+Himachal Pradesh,Chamba,Chamba,Potato,Other,FAQ,2025-05-19,1200,1400,1300,19,5,2025,0,1
+Himachal Pradesh,Hamirpur,Hamirpur,Potato,Other,Non-FAQ,2025-05-19,1600,2000,1800,19,5,2025,0,1
+Haryana,Gurgaon,Gurgaon,Onion,Other,FAQ,2025-05-19,1000,1400,1200,19,5,2025,0,0
+West Bengal,Puruliya,Balarampur,Potato,Other,FAQ,2025-05-19,1500,1800,1600,19,5,2025,0,1
+Andhra Pradesh,Chittor,Kalikiri,Tomato,Hybrid,FAQ,2025-05-19,830,1000,950,19,5,2025,0,2
+Andhra Pradesh,Chittor,Punganur,Tomato,Hybrid,FAQ,2025-05-19,900,1100,1000,19,5,2025,0,2
+Andhra Pradesh,Chittor,Vayalapadu,Tomato,Hybrid,FAQ,2025-05-19,880,1040,960,19,5,2025,0,2
+Uttrakhand,Dehradoon,Rishikesh,Tomato,Other,FAQ,2025-05-19,600,950,800,19,5,2025,0,2
+Uttrakhand,Haridwar,Haridwar Union,Tomato,Hybrid,FAQ,2025-05-19,700,1000,800,19,5,2025,0,2
+Uttrakhand,Haridwar,Manglaur,Potato,Other,FAQ,2025-05-19,700,850,800,19,5,2025,0,1
+Uttrakhand,Nanital,Ramnagar,Tomato,Other,FAQ,2025-05-19,2100,2500,2300,19,5,2025,0,2
+West Bengal,Hooghly,Sheoraphuly,Onion,Local,FAQ,2025-05-19,1500,1700,1600,19,5,2025,0,0
+West Bengal,Hooghly,Sheoraphuly,Tomato,Other,FAQ,2025-05-19,1800,2200,2000,19,5,2025,0,2
+West Bengal,Medinipur(W),Ghatal,Onion,Onion,FAQ,2025-05-19,1600,1800,1700,19,5,2025,0,0
+Gujarat,Surendranagar,Vadhvan,Tomato,Tomato,Non-FAQ,2025-05-19,1500,2000,1750,19,5,2025,0,2
+Gujarat,Vadodara(Baroda),Padra,Onion,Other,FAQ,2025-05-19,1200,1600,1400,19,5,2025,0,0
+Gujarat,Vadodara(Baroda),Padra,Potato,Other,FAQ,2025-05-19,1500,2200,1850,19,5,2025,0,1
+Gujarat,Navsari,Bilimora,Potato,Other,FAQ,2025-05-19,1500,2000,1800,19,5,2025,0,1
+Kerala,Kozhikode(Calicut),Quilandy,Tomato,Other,FAQ,2025-05-19,1700,1800,1700,19,5,2025,0,2
+Kerala,Kozhikode(Calicut),Vengeri(Kozhikode),Tomato,Tomato,FAQ,2025-05-19,1600,1900,1900,19,5,2025,0,2
+Kerala,Malappuram,Kottakkal,Potato,Other,FAQ,2025-05-19,2600,2800,2700,19,5,2025,0,1
+Kerala,Kozhikode(Calicut),Quilandy,Potato,Other,FAQ,2025-05-19,2700,2800,2700,19,5,2025,0,1
+Kerala,Kozhikode(Calicut),Perambra,Onion,Other,FAQ,2025-05-19,2000,2200,2100,19,5,2025,0,0
+Kerala,Kozhikode(Calicut),Perambra,Tomato,Tomato,FAQ,2025-05-19,1700,2000,1800,19,5,2025,0,2
+Kerala,Malappuram,Perinthalmanna,Onion,Onion,FAQ,2025-05-19,1800,2200,1900,19,5,2025,0,0
+Odisha,Dhenkanal,Hindol,Tomato,Tomato,Non-FAQ,2025-05-19,1800,2000,1900,19,5,2025,0,2
+Odisha,Ganjam,Bhanjanagar,Tomato,Other,FAQ,2025-05-19,1600,1800,1700,19,5,2025,0,2
+Odisha,Kendrapara,Kendrapara(Marshaghai),Tomato,Tomato,Non-FAQ,2025-05-19,2500,3000,2500,19,5,2025,0,2
+Odisha,Nayagarh,Bahadajholla,Tomato,Other,FAQ,2025-05-19,1400,1400,1400,19,5,2025,0,2
+Odisha,Sundergarh,Panposh,Tomato,Other,Non-FAQ,2025-05-19,2000,2600,2400,19,5,2025,0,2
+Odisha,Sundergarh,Sargipali,Onion,Other,Non-FAQ,2025-05-19,1700,2200,2000,19,5,2025,0,0
+Odisha,Boudh,Khunthabandha,Onion,Other,Non-FAQ,2025-05-19,1000,1500,1200,19,5,2025,0,0
+Odisha,Boudh,Boudh,Tomato,Other,Non-FAQ,2025-05-19,1600,2000,1800,19,5,2025,0,2
+Odisha,Boudh,Boudh,Onion,Other,Non-FAQ,2025-05-19,1000,2000,1500,19,5,2025,0,0
+Kerala,Palakad,Koduvayoor,Onion,Small,FAQ,2025-05-19,5800,6200,6000,19,5,2025,0,0
+Madhya Pradesh,Morena,Sabalgarh(F&V),Potato,Jyoti,FAQ,2025-05-19,350,400,375,19,5,2025,0,1
+Odisha,Bhadrak,Chandabali,Potato,Other,FAQ,2025-05-19,1800,2200,2000,19,5,2025,0,1
+Kerala,Alappuzha,Harippad,Onion,Other,FAQ,2025-05-19,5000,5500,5000,19,5,2025,0,0
+Kerala,Alappuzha,Mannar,Onion,Small,FAQ,2025-05-19,4000,4200,4100,19,5,2025,0,0
+Kerala,Ernakulam,Angamaly,Tomato,Other,FAQ,2025-05-19,3200,4000,3500,19,5,2025,0,2
+Himachal Pradesh,Solan,Solan(Nalagarh),Tomato,Other,FAQ,2025-05-19,1300,1500,1400,19,5,2025,0,2
+Jammu and Kashmir,Kathua,Kathua,Tomato,Other,FAQ,2025-05-19,1200,1400,1300,19,5,2025,0,2
+Jammu and Kashmir,Rajouri,Rajouri (F&V),Tomato,Other,Non-FAQ,2025-05-19,2000,2400,2200,19,5,2025,0,2
+Kerala,Kannur,Kannur,Onion,Other,FAQ,2025-05-19,2000,2200,2100,19,5,2025,0,0
+Kerala,Ernakulam,North Paravur,Potato,(Red Nanital),FAQ,2025-05-19,4000,5000,4500,19,5,2025,0,1
+Kerala,Ernakulam,Perumbavoor,Onion,Onion,FAQ,2025-05-19,1600,2600,2000,19,5,2025,0,0
+Kerala,Ernakulam,Perumbavoor,Tomato,Tomato,FAQ,2025-05-19,2000,3000,2500,19,5,2025,0,2
+Punjab,Amritsar,Rayya,Potato,Other,Non-FAQ,2025-05-19,700,700,700,19,5,2025,0,1
+Uttrakhand,Dehradoon,Rishikesh,Potato,Other,FAQ,2025-05-19,700,900,800,19,5,2025,0,1
+Kerala,Thirssur,Thrissur,Tomato,Tomato,FAQ,2025-05-19,1500,1500,1500,19,5,2025,0,2
+Kerala,Thiruvananthapuram,Parassala,Tomato,Tomato,FAQ,2025-05-19,2800,3000,2800,19,5,2025,0,2
+Nagaland,Kohima,Kohima,Potato,Potato,FAQ,2025-05-19,4000,4200,4100,19,5,2025,0,1
+Kerala,Thirssur,Thrissur,Onion,Onion,FAQ,2025-05-19,2000,2000,2000,19,5,2025,0,0
+Odisha,Boudh,Boudh,Tomato,Other,FAQ,2025-05-19,1800,2200,2000,19,5,2025,0,2
+Kerala,Palakad,Koduvayoor,Tomato,Other,FAQ,2025-05-19,2000,2400,2200,19,5,2025,0,2
+Odisha,Boudh,Khunthabandha,Tomato,Other,FAQ,2025-05-19,1200,1800,1500,19,5,2025,0,2
+Punjab,Amritsar,Rayya,Onion,Red,FAQ,2025-05-19,2000,2000,2000,19,5,2025,0,0
+Punjab,Fazilka,Fazilka,Onion,Other,FAQ,2025-05-19,1000,1800,1500,19,5,2025,0,0
+Punjab,Hoshiarpur,Garh Shankar,Onion,Other,Non-FAQ,2025-05-19,900,1100,1000,19,5,2025,0,0
+Punjab,Hoshiarpur,Mukerian(Talwara),Potato,Potato,FAQ,2025-05-19,800,1200,1000,19,5,2025,0,1
+Punjab,Ludhiana,Doraha,Onion,Other,Non-FAQ,2025-05-19,1000,1800,1500,19,5,2025,0,0
+Odisha,Dhenkanal,Hindol,Onion,Other,Non-FAQ,2025-05-19,1500,2000,1800,19,5,2025,0,0
+Odisha,Dhenkanal,Kamakhyanagar,Onion,Onion,Non-FAQ,2025-05-19,1900,2100,2000,19,5,2025,0,0
+Kerala,Ernakulam,Ernakulam,Tomato,Tomato,FAQ,2025-05-19,2600,2800,2700,19,5,2025,0,2
+Kerala,Ernakulam,Angamaly,Potato,Potato,FAQ,2025-05-19,3400,4000,3800,19,5,2025,0,1
+Kerala,Alappuzha,Cherthala,Onion,Big,FAQ,2025-05-19,2500,2700,2600,19,5,2025,0,0
+Kerala,Alappuzha,Mannar,Onion,Big,FAQ,2025-05-19,2200,2400,2300,19,5,2025,0,0
+Kerala,Alappuzha,Mannar,Potato,Other,FAQ,2025-05-19,3500,3700,3600,19,5,2025,0,1
+Kerala,Alappuzha,Mannar,Tomato,Other,FAQ,2025-05-19,3500,3800,3600,19,5,2025,0,2
+Kerala,Kozhikode(Calicut),Mukkom,Tomato,Tomato,FAQ,2025-05-19,1800,2100,2000,19,5,2025,0,2
+Kerala,Kozhikode(Calicut),Palayam,Onion,Other,FAQ,2025-05-19,1700,1700,1700,19,5,2025,0,0
+Kerala,Kozhikode(Calicut),Perambra,Potato,Other,FAQ,2025-05-19,2500,2800,2700,19,5,2025,0,1
+Kerala,Kozhikode(Calicut),Quilandy,Onion,Other,FAQ,2025-05-19,2100,2200,2100,19,5,2025,0,0
+Kerala,Kottayam,Pampady,Tomato,Other,FAQ,2025-05-19,2800,4000,3000,19,5,2025,0,2
+Kerala,Ernakulam,Thrippunithura,Tomato,Tomato,FAQ,2025-05-19,3500,4000,3700,19,5,2025,0,2
+Kerala,Idukki,Munnar,Potato,Other,FAQ,2025-05-19,4000,6000,5000,19,5,2025,0,1
+Kerala,Idukki,Munnar,Tomato,Other,FAQ,2025-05-19,2500,3000,3000,19,5,2025,0,2
+Kerala,Kannur,Thalasserry,Onion,1st Sort,FAQ,2025-05-19,1800,2100,2000,19,5,2025,0,0
+Kerala,Kottayam,Ettumanoor,Potato,Potato,FAQ,2025-05-19,3200,3400,3300,19,5,2025,0,1
+Kerala,Kottayam,Pampady,Potato,Other,FAQ,2025-05-19,3300,4500,4000,19,5,2025,0,1
+Kerala,Kottayam,Ettumanoor,Onion,Big,FAQ,2025-05-19,2100,2300,2200,19,5,2025,0,0
+Punjab,Ludhiana,Khanna,Onion,Other,FAQ,2025-05-19,800,1800,1200,19,5,2025,0,0
+Uttar Pradesh,Badaun,Visoli,Potato,Desi,FAQ,2025-05-19,750,750,750,19,5,2025,0,1
+Uttar Pradesh,Balrampur,Tulsipur,Potato,Desi,FAQ,2025-05-19,1100,1150,1130,19,5,2025,0,1
+Uttar Pradesh,Balrampur,Tulsipur,Tomato,Deshi,FAQ,2025-05-19,1120,1170,1150,19,5,2025,0,2
+Uttar Pradesh,Agra,Achnera,Onion,Red,FAQ,2025-05-19,1160,1240,1200,19,5,2025,0,0
+Uttar Pradesh,Agra,Achnera,Potato,Desi,FAQ,2025-05-19,1080,1280,1180,19,5,2025,0,1
+Uttar Pradesh,Agra,Fatehabad,Onion,Red,FAQ,2025-05-19,900,1200,1200,19,5,2025,0,0
+Uttar Pradesh,Aligarh,Charra,Tomato,Deshi,FAQ,2025-05-19,1000,1200,1100,19,5,2025,0,2
+Uttar Pradesh,Bijnor,Bijnaur,Onion,Red,FAQ,2025-05-19,1160,1250,1190,19,5,2025,0,0
+Uttar Pradesh,Sant Kabir Nagar,Khalilabad,Tomato,Hybrid,FAQ,2025-05-19,500,600,550,19,5,2025,0,2
+Uttar Pradesh,Shamli,Kairana,Tomato,Hybrid,FAQ,2025-05-19,800,900,850,19,5,2025,0,2
+Uttar Pradesh,Pillibhit,Pilibhit,Onion,Red,Non-FAQ,2025-05-19,1100,1195,1145,19,5,2025,0,0
+Uttar Pradesh,Etawah,Jasvantnagar,Onion,Red,FAQ,2025-05-19,1250,1350,1300,19,5,2025,0,0
+Uttar Pradesh,Firozabad,Sirsaganj,Tomato,Hybrid,FAQ,2025-05-19,1000,1200,1100,19,5,2025,0,2
+Uttar Pradesh,Kaushambi,Manjhanpur,Onion,Red,FAQ,2025-05-19,1140,1320,1225,19,5,2025,0,0
+Tripura,Khowai,Teliamura,Tomato,Deshi,FAQ,2025-05-19,2700,2900,2800,19,5,2025,0,2
+Uttar Pradesh,Mau(Maunathbhanjan),Doharighat,Potato,Potato,FAQ,2025-05-19,1700,1800,1750,19,5,2025,0,1
+Uttar Pradesh,Mau(Maunathbhanjan),Kopaganj,Onion,Red,FAQ,2025-05-19,1200,1300,1250,19,5,2025,0,0
+Uttar Pradesh,Pillibhit,Pilibhit,Onion,Red,FAQ,2025-05-19,1200,1300,1250,19,5,2025,0,0
+Punjab,Ropar (Rupnagar),Morinda,Potato,Potato,FAQ,2025-05-19,700,900,800,19,5,2025,0,1
+Punjab,Tarntaran,Patti,Onion,Other,FAQ,2025-05-19,1200,1600,1400,19,5,2025,0,0
+Punjab,Tarntaran,Patti,Tomato,Other,FAQ,2025-05-19,1200,1600,1400,19,5,2025,0,2
+Punjab,Moga,Kot ise Khan,Potato,Other,FAQ,2025-05-19,1000,1200,1100,19,5,2025,0,1
+Punjab,Moga,Nihal Singh Wala,Potato,Other,FAQ,2025-05-19,1000,1400,1200,19,5,2025,0,1
+Rajasthan,Ganganagar,Sriganganagar (F&V),Onion,Other,FAQ,2025-05-19,900,1300,1100,19,5,2025,0,0
+Telangana,Hyderabad,Mahboob Manison,Onion,2nd Sort,FAQ,2025-05-19,1000,1300,1200,19,5,2025,0,0
+Telangana,Ranga Reddy,Kukatpally(Rythu Bazar),Onion,1st Sort,FAQ,2025-05-19,1700,1700,1700,19,5,2025,0,0
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),Tomato,Deshi,Non-FAQ,2025-05-19,1300,1300,1300,19,5,2025,0,2
+Tripura,Gomati,Nutanbazar,Potato,Local,FAQ,2025-05-19,2350,2500,2450,19,5,2025,0,1
+Rajasthan,Ganganagar,Suratgarh,Onion,1st Sort,FAQ,2025-05-19,650,800,700,19,5,2025,0,0
+Rajasthan,Jaipur Rural,Bassi,Potato,Other,Non-FAQ,2025-05-19,1800,2000,1900,19,5,2025,0,1
+Rajasthan,Jaipur,Jaipur (F&V),Onion,Other,FAQ,2025-05-19,700,1400,1050,19,5,2025,0,0
